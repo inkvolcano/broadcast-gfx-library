@@ -18,3 +18,7 @@ Alpha-channel broadcast graphics for streams and live shows: wipes, stingers, ov
 | The gallery page | `index.html` |
 
 The web previews play with transparency in Chrome, Edge and Firefox.
+
+## Licence
+
+Free to use, personal and commercial. Credit ("Graphics: inkvolcano") is appreciated but not required. See [LICENSE.md](LICENSE.md).
